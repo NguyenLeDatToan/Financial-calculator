@@ -1,5 +1,7 @@
 # Financial Calculator (Python + Colab)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NguyenLeDatToan/Financial-calculator/blob/main/financial_calculator.ipynb)
+
 Các chức năng chính:
 
 - Tính giá trị tương lai của niên kim (annuity) với tăng trưởng theo tháng hoặc liên tục (continuous).
@@ -8,6 +10,10 @@ Các chức năng chính:
 - Tính thời gian để số tiền gấp đôi với lãi suất cho trước (discrete/continuous).
 - Giải phương trình logarit (có `log`, `ln`) bằng SymPy.
 - Chuyển đổi sang/và từ dạng khoa học (scientific notation).
+
+## Liên kết Colab (chia sẻ công khai)
+
+- https://colab.research.google.com/github/NguyenLeDatToan/Financial-calculator/blob/main/financial_calculator.ipynb
 
 ## Dùng trên Google Colab
 
